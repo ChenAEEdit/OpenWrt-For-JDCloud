@@ -17,6 +17,7 @@
 /target/linux/feeds
 /overlay
 /package/feeds
+/package/UA3f
 /package/openwrt-packages
 /*.patch
 /llvm-bpf*
